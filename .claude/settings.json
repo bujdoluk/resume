@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(composer update *)",
+      "Bash(wsl -d Ubuntu -- bash -lc \"cat /home/lukas/projects/resume/resources/js/app.js; echo '---vite---'; cat /home/lukas/projects/resume/vite.config.js; echo '---view---'; find /home/lukas/projects/resume/resources/views -type f; echo '---'; cat /home/lukas/projects/resume/resources/views/*.blade.php 2>&1; echo '---routes---'; cat /home/lukas/projects/resume/routes/web.php; echo '---pkg---'; cat /home/lukas/projects/resume/package.json\")"
+    ]
+  }
+}
